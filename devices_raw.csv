@@ -1,0 +1,17 @@
+device_id, device_type, status, assigned_to
+D201, Laptop, Active, Ali
+D202, desktop, active, Sara
+D203, Printer, Repair, Lab A
+D203, printer,, Lab A
+D204, LAPTOP, Active, Hina
+D205, Router, Spare, Store
+D206, Desktop, Repair, Bilal
+```[cite: 2]
+
+Notice the four messes already sitting in it—extra spaces after commas, inconsistent capitalization, a blank `assigned_to` on the second `D203`, and a duplicate `D203` ID—which you will clean into `devices_clean.csv` next[cite: 1, 2].
+
+<ElicitationsGroup message="How do you want to proceed after saving the screenshot?">
+  <Elicitation label="Network tab looks empty" query="I opened the Network tab and pressed Ctrl+Shift+R, but no requests showed up."/>
+  <Elicitation label="Help clean D203" query="I saved devices_raw.csv; how should I decide between the two D203 rows?"/>
+  <Elicitation label="Commit Task 1 first" query="Before Task 2, show me how to commit index.html, style.css, and my screenshot in VS Code."/>
+</ElicitationsGroup>
