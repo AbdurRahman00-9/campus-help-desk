@@ -8,7 +8,12 @@
 ## Task 2: CSV Cleaning, SQLite Import & Queries
 - Cleaned `devices_raw.csv` into `devices_clean.csv`: trimmed extra spaces, standardized casing, and resolved the duplicate `D203` record by keeping the `Repair` entry.
 - Imported `devices_clean.csv` into `devices.db` and validated three queries in `queries.sql` (devices needing repair, counts by status, and individual assignments).
-- Evidence: `screenshots/Screenshot_devices.clean.png`, `screenshots/task2_sqlqueries.png`, `screenshots/task2_sqlqueries2.png`, `screenshots/task2_sqlqueries3.png`
+- Evidence:
+  - ![Cleaned devices CSV](screenshots/Screenshot_devices.clean.png)
+  - ![SQL query 1](screenshots/task2_sqlqueries.png)
+  - ![SQL query 2](screenshots/task2_sqlqueries2.png)
+  - ![SQL query 3](screenshots/task2_sqlqueries3.png)
+```[cite: 11]
 
 ## Task 3: Backup Time Estimator (`backup_estimator.py`)
 - Implemented `estimate_backup_hours()` using practical throughput (`0.85` efficiency factor) and `ValueError` input validation.
