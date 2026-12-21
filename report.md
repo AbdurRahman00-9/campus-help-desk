@@ -26,6 +26,18 @@
 - Evidence:
   - ![Task 4 Git commit](screenshots/task4_gitcommit.png)
 
-## Task 5: Privacy, Sharing & Access Control
-- Verified no real credentials or sensitive personal records are present in the repository or screenshots.
-- Sharing policy: least-privilege/view-only access for evaluators, with access revoked after review (or simulated offline where applicable).
+## Task 5: Cloud, Virtual Machine & Privacy Plan
+- **Stay local:** Active editing in VS Code, `devices_raw.csv` staging, local SQLite work (`devices.db`), and quick `python -m http.server 8000` checks so draft changes stay fast and offline-capable.
+- **Move to cloud (SaaS):** Versioned backup copies of `devices_clean.csv`, documentation, and the GitHub repository (`campus-help-desk`) for off-site recovery and easy sharing.
+- **Run in a virtual machine (IaaS):** An isolated Linux VM for testing CLI tools, scripts, and package installs without risking the host OS or lab records.
+- **Service models:**
+  - Cloud file backup & docs: **SaaS** (or **IaaS** object storage if managing raw buckets directly).
+  - GitHub repository hosting: **SaaS**.
+  - Linux testing VM: **IaaS**.
+- **Privacy & access control:** Only fictional lab data is used (no real passwords, tokens, or personal student/staff records). One fictional file was shared with view-only access and then revoked after review (simulated offline if no live cloud drive was used).
+
+| Risk | Service Model | Mitigation |
+| --- | --- | --- |
+| Accidental public or over-shared link | SaaS | Default to private/view-only permissions, audit shares, and revoke access once review ends. |
+| Stale, overwritten, or corrupted backup | SaaS / IaaS | Keep dated/versioned snapshots and verify `devices_clean.csv` + `devices.db` checksums periodically. |
+| VM misconfiguration or exposed test service | IaaS | Keep the VM isolated from production records, disable unneeded ports, and snapshot before major changes. |
